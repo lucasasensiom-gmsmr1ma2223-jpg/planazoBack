@@ -1,0 +1,20 @@
+NODE_ENV=development
+PORT=4000
+
+MONGO_URI=mongodb+srv://planazoUser:rcGBrIQnwnsoiL2q@cluster0.cs7isa8.mongodb.net/?appName=Cluster0
+
+JWT_SECRET=planazo_123456789_secret
+JWT_EXPIRES_IN=7d
+
+APP_URL=http://localhost:5173
+
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=587
+SMTP_USER=tu_correo@gmail.com
+SMTP_PASS=tu_password_o_app_password
+MAIL_FROM="Planazo <no-reply@planazo.local>"
+
+CLOUDINARY_CLOUD_NAME=xxxx
+CLOUDINARY_API_KEY=xxxx
+CLOUDINARY_API_SECRET=xxxx
+CLOUDINARY_FOLDER=planazo_mvp
